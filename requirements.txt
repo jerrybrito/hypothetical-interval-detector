@@ -1,0 +1,2 @@
+# Requires: theoretical-latency
+# (Not available on PyPI)
